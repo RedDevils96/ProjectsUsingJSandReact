@@ -6,6 +6,7 @@ import AddBookTitlesAndChaptersComponent from "./AddBookTitlesAndChaptersCompone
 import ShowBookProgressDetails from "./ShowBookProgressDetails";
 import EmptyListMessageComponent from "./EmptyListMessageComponent";
 import ClearListComponent from "./ClearListComponent";
+import AllCountsComponent from "./AllCountsComponent";
 
 function App() {
 
@@ -54,6 +55,12 @@ function App() {
           bookTitlesAndChaptersList={bookTitlesAndChaptersList}
           setBookTitlesAndChaptersList={setBookTitlesAndChaptersList}
           setBookId={setBookId} />
+        : ''
+      }
+
+      {bookTitlesAndChaptersList.length > 0 ?
+        <AllCountsComponent
+          bookTitlesAndChaptersList={bookTitlesAndChaptersList} />
         : ''
       }
 
