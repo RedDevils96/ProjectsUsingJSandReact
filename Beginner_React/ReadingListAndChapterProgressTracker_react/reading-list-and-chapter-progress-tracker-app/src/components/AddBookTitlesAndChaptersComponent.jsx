@@ -7,7 +7,9 @@ function AddBookTitlesAndChaptersComponent({ bookTitlesAndChaptersList,
             {
                 bookId: bookId,
                 bookTitle: bookTitleInput,
-                bookTotalChapter: totalChapterInput
+                bookTotalChapter: totalChapterInput,
+                chaptersRead: 0,
+                inProgress: false
             }
             ]
         );

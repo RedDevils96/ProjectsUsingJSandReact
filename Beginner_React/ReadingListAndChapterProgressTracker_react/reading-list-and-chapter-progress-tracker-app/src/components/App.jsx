@@ -3,6 +3,7 @@ import { useState } from "react";
 import BookTitleInputComponent from "./BookTitleInputComponent";
 import TotalChaptersInputComponent from "./TotalChaptersInputComponent";
 import AddBookTitlesAndChaptersComponent from "./AddBookTitlesAndChaptersComponent";
+import ShowBookProgressDetails from "./ShowBookProgressDetails";
 
 function App() {
 
@@ -38,6 +39,10 @@ function App() {
         bookId={bookId}
         setBookId={setBookId}
       />
+
+      <ShowBookProgressDetails
+        bookTitlesAndChaptersList={bookTitlesAndChaptersList} />
+
     </>
   )
 }
