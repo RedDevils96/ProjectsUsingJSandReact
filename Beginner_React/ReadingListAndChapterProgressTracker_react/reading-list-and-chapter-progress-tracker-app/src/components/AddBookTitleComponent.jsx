@@ -7,7 +7,7 @@ function AddBookTitleComponent({ bookTitleInput, setBookTitleInput }) {
         <>
             <label>
                 Enter Book Title :
-                <input value={bookTitleInput} onChange={handleOnChange} />
+                {' '}<input value={bookTitleInput} onChange={handleOnChange} />
             </label>
         </>
     )

@@ -1,10 +1,12 @@
 import AddBookTitleComponent from "./AddBookTitleComponent";
 
 import { useState } from "react";
+import AddTotalChaptersComponent from "./AddTotalChaptersComponent";
 
 function App() {
 
   const [bookTitleInput, setBookTitleInput] = useState('');
+  const [totalChapterInput, setTotalChapterInput] = useState('');
 
   return (
     <>
@@ -13,7 +15,11 @@ function App() {
         bookTitleInput={bookTitleInput}
         setBookTitleInput={setBookTitleInput} />
 
+      <br />
 
+      <AddTotalChaptersComponent
+        totalChapterInput={totalChapterInput}
+        setTotalChapterInput={setTotalChapterInput} />
     </>
   )
 }
