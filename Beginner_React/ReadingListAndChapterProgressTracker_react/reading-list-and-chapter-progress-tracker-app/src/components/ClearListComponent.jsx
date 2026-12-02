@@ -1,4 +1,5 @@
-function ClearListComponent({ setBookTitlesAndChaptersList, setBookId }) {
+function ClearListComponent({ bookTitlesAndChaptersList,
+    setBookTitlesAndChaptersList, setBookId }) {
     function handleOnClick() {
         setBookTitlesAndChaptersList([]);
         setBookId(1);

@@ -49,9 +49,13 @@ function App() {
       <EmptyListMessageComponent
         bookTitlesAndChaptersList={bookTitlesAndChaptersList} />
 
-      <ClearListComponent
-        setBookTitlesAndChaptersList={setBookTitlesAndChaptersList}
-        setBookId={setBookId} />
+      {bookTitlesAndChaptersList.length > 0 ?
+        <ClearListComponent
+          bookTitlesAndChaptersList={bookTitlesAndChaptersList}
+          setBookTitlesAndChaptersList={setBookTitlesAndChaptersList}
+          setBookId={setBookId} />
+        : ''
+      }
 
     </>
   )
