@@ -6,6 +6,7 @@ import ShowProductList from "./ShowProductList";
 import ShowProductListEmptyMessage
   from "./ShowProductListEmptyMessage";
 import ClearProductList from "./ClearProductList";
+import ShowInStockAndOOSCount from "./ShowInStockAndOOSCount";
 
 function App() {
 
@@ -15,6 +16,7 @@ function App() {
 
   return (
     <>
+
       <ProductInput
         productInputValue={productInputValue}
         setProductInputValue={setProductInputValue} />
@@ -41,6 +43,14 @@ function App() {
           setProductId={setProductId} />
         :
         ''}
+
+      {productList.length > 0 ?
+        <ShowInStockAndOOSCount
+          productList={productList}
+        />
+        :
+        ''}
+
     </>
   )
 }
