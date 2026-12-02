@@ -1,4 +1,4 @@
-function AddBookTitleComponent({ bookTitleInput, setBookTitleInput }) {
+function BookTitleInputComponent({ bookTitleInput, setBookTitleInput }) {
     function handleOnChange(e) {
         setBookTitleInput(e.target.value);
     }
@@ -13,4 +13,4 @@ function AddBookTitleComponent({ bookTitleInput, setBookTitleInput }) {
     )
 }
 
-export default AddBookTitleComponent;
+export default BookTitleInputComponent;

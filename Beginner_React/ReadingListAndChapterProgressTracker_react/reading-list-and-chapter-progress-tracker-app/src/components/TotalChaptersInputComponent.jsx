@@ -1,4 +1,4 @@
-function AddTotalChaptersComponent({ totalChapterInput, setTotalChapterInput }) {
+function TotalChaptersInputComponent({ totalChapterInput, setTotalChapterInput }) {
     function handleOnChange(e) {
         setTotalChapterInput(e.target.value);
     }
@@ -12,4 +12,4 @@ function AddTotalChaptersComponent({ totalChapterInput, setTotalChapterInput }) 
     )
 }
 
-export default AddTotalChaptersComponent;
+export default TotalChaptersInputComponent;
