@@ -4,9 +4,19 @@ function StockButton({ productList, productId, setProductList, thisProduct }) {
             productList.map(
                 product => {
                     if (product.id === productId) {
-                        return {
-                            ...product,
-                            inStock: !product.inStock
+                        if (e.target.innerText === "Move In Stock") {
+                            return {
+                                ...product,
+                                quantity: 1,
+                                inStock: !product.inStock
+                            }
+                        }
+                        else {
+                            return {
+                                ...product,
+                                quantity: 0,
+                                inStock: !product.inStock
+                            }
                         }
                     }
                     else {

@@ -1,4 +1,5 @@
-function QuantityButtons({ productList, productId, setProductList }) {
+function QuantityButtons({ productList, productId, setProductList,
+    thisProduct }) {
     function handleOnClick(e) {
         setProductList(productList.map(
             product => {
@@ -33,22 +34,27 @@ function QuantityButtons({ productList, productId, setProductList }) {
     function handleSubClick(product) {
         return {
             ...product,
-            quantity: (product.quantity - 1)
+            quantity: (product.quantity > 0) ? (product.quantity - 1) : product.quantity,
+            inStock: (product.quantity - 1 > 0) ? true : false
         }
     }
 
     function handleResetClick(product) {
         return {
             ...product,
-            quantity: 0
+            quantity: 0,
+            inStock: false
         }
     }
 
     return (
         <>
-            <button onClick={handleOnClick}>+</button>
-            <button onClick={handleOnClick}>Reset</button>
-            <button onClick={handleOnClick}>-</button>
+            <button disabled={!thisProduct.inStock}
+                onClick={handleOnClick}>+</button>
+            <button disabled={!thisProduct.inStock}
+                onClick={handleOnClick}>Reset</button>
+            <button disabled={!thisProduct.inStock}
+                onClick={handleOnClick}>-</button>
         </>
     )
 }
