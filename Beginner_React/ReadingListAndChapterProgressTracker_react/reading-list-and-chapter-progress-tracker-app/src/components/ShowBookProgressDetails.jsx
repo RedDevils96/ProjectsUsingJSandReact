@@ -1,4 +1,6 @@
-function ShowBookProgressDetails({ bookTitlesAndChaptersList }) {
+import ChaptersButtonsComponent from "./ChaptersButtonsComponent";
+
+function ShowBookProgressDetails({ bookTitlesAndChaptersList, setBookTitlesAndChaptersList }) {
     return (
         <>
             <ul>
@@ -11,6 +13,10 @@ function ShowBookProgressDetails({ bookTitlesAndChaptersList }) {
                                 {bookTileAndChapter.chaptersRead}
                                 /
                                 {bookTileAndChapter.bookTotalChapter}
+                                <ChaptersButtonsComponent
+                                    bookTitlesAndChaptersList={bookTitlesAndChaptersList}
+                                    setBookTitlesAndChaptersList={setBookTitlesAndChaptersList}
+                                    thisBookId={bookTileAndChapter.bookId} />
                             </li>
                         )
                     )

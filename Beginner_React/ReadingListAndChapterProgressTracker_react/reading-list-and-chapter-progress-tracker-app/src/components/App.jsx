@@ -41,7 +41,8 @@ function App() {
       />
 
       <ShowBookProgressDetails
-        bookTitlesAndChaptersList={bookTitlesAndChaptersList} />
+        bookTitlesAndChaptersList={bookTitlesAndChaptersList}
+        setBookTitlesAndChaptersList={setBookTitlesAndChaptersList} />
 
     </>
   )
