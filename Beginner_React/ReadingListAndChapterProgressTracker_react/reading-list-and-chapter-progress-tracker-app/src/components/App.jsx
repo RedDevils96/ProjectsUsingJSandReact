@@ -1,7 +1,19 @@
+import AddBookTitleComponent from "./AddBookTitleComponent";
+
+import { useState } from "react";
+
 function App() {
+
+  const [bookTitleInput, setBookTitleInput] = useState('');
+
   return (
     <>
-      <h1>Hello</h1>
+
+      <AddBookTitleComponent
+        bookTitleInput={bookTitleInput}
+        setBookTitleInput={setBookTitleInput} />
+
+
     </>
   )
 }
