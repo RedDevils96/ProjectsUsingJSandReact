@@ -5,7 +5,6 @@ function ShowProductListEmptyMessage({ productList }) {
                 <h4>The Product List is empty.
                     Please add some products</h4>
                 : ''}
-
         </>
     )
 }

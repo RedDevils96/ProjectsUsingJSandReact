@@ -5,6 +5,7 @@ import { useState } from "react";
 import ShowProductList from "./ShowProductList";
 import ShowProductListEmptyMessage
   from "./ShowProductListEmptyMessage";
+import ClearProductList from "./ClearProductList";
 
 function App() {
 
@@ -33,6 +34,13 @@ function App() {
       <ShowProductList
         productList={productList}
         setProductList={setProductList} />
+
+      {productList.length > 0 ?
+        <ClearProductList
+          setProductList={setProductList}
+          setProductId={setProductId} />
+        :
+        ''}
     </>
   )
 }
