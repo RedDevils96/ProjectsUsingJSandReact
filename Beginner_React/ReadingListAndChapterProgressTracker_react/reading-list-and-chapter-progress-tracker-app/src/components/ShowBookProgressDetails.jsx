@@ -1,4 +1,5 @@
 import ChaptersButtonsComponent from "./ChaptersButtonsComponent";
+import ReadingStatusButton from "./ReadingStatusButton";
 
 function ShowBookProgressDetails({ bookTitlesAndChaptersList, setBookTitlesAndChaptersList }) {
     return (
@@ -17,6 +18,11 @@ function ShowBookProgressDetails({ bookTitlesAndChaptersList, setBookTitlesAndCh
                                     bookTitlesAndChaptersList={bookTitlesAndChaptersList}
                                     setBookTitlesAndChaptersList={setBookTitlesAndChaptersList}
                                     thisBookId={bookTileAndChapter.bookId} />
+                                <ReadingStatusButton
+                                    bookTitlesAndChaptersList={bookTitlesAndChaptersList}
+                                    setBookTitlesAndChaptersList={setBookTitlesAndChaptersList}
+                                    thisBookId={bookTileAndChapter.bookId}
+                                    thisBook={bookTileAndChapter} />
                             </li>
                         )
                     )
