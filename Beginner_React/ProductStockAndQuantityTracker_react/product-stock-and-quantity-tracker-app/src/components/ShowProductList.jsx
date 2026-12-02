@@ -2,6 +2,7 @@ import QuantityButtons from "./QuantityButtons";
 
 import StockStatus from "./StockStatus";
 import StockButton from "./StockButton";
+import RemoveButton from "./RemoveButton";
 
 function ShowProductList({ productList, setProductList }) {
     function handleInStock() {
@@ -32,6 +33,10 @@ function ShowProductList({ productList, setProductList }) {
                                 productId={product.id}
                                 setProductList={setProductList}
                                 thisProduct={product} />
+                            {' '}<RemoveButton
+                                productList={productList}
+                                setProductList={setProductList}
+                                productId={product.id} />
                         </li>
                 )}
             </ul>

@@ -51,9 +51,9 @@ function QuantityButtons({ productList, productId, setProductList,
         <>
             <button disabled={!thisProduct.inStock}
                 onClick={handleOnClick}>+</button>
-            <button disabled={!thisProduct.inStock}
+            {' '}<button disabled={!thisProduct.inStock}
                 onClick={handleOnClick}>Reset</button>
-            <button disabled={!thisProduct.inStock}
+            {' '}<button disabled={!thisProduct.inStock}
                 onClick={handleOnClick}>-</button>
         </>
     )

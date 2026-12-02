@@ -3,6 +3,8 @@ import ProductInput from "./ProductInput";
 
 import { useState } from "react";
 import ShowProductList from "./ShowProductList";
+import ShowProductListEmptyMessage
+  from "./ShowProductListEmptyMessage";
 
 function App() {
 
@@ -24,6 +26,9 @@ function App() {
         productId={productId}
         setProductId={setProductId}
       />
+
+      <ShowProductListEmptyMessage
+        productList={productList} />
 
       <ShowProductList
         productList={productList}
