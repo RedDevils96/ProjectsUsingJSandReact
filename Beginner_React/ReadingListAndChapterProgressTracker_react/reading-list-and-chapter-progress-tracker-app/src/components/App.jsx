@@ -5,6 +5,7 @@ import TotalChaptersInputComponent from "./TotalChaptersInputComponent";
 import AddBookTitlesAndChaptersComponent from "./AddBookTitlesAndChaptersComponent";
 import ShowBookProgressDetails from "./ShowBookProgressDetails";
 import EmptyListMessageComponent from "./EmptyListMessageComponent";
+import ClearListComponent from "./ClearListComponent";
 
 function App() {
 
@@ -47,6 +48,10 @@ function App() {
 
       <EmptyListMessageComponent
         bookTitlesAndChaptersList={bookTitlesAndChaptersList} />
+
+      <ClearListComponent
+        setBookTitlesAndChaptersList={setBookTitlesAndChaptersList}
+        setBookId={setBookId} />
 
     </>
   )
