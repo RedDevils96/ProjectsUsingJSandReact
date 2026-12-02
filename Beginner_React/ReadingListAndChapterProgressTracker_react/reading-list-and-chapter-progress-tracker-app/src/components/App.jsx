@@ -1,7 +1,7 @@
-import BookTitleInputComponent from "./AddBookTitleComponent";
-import TotalChaptersInputComponent from "./AddTotalChaptersComponent";
 
 import { useState } from "react";
+import BookTitleInputComponent from "./BookTitleInputComponent";
+import TotalChaptersInputComponent from "./TotalChaptersInputComponent";
 
 function App() {
 
