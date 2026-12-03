@@ -3,6 +3,7 @@ import OversInputComponent from "./OversInputComponent";
 
 import { useState } from "react";
 import ShowOversAndRunsComponent from "./ShowOversAndRunsComponent";
+import ClearAllOversComponent from "./ClearAllOversComponent";
 
 function App() {
 
@@ -29,6 +30,16 @@ function App() {
         oversList={oversList}
         setOversList={setOversList}
       />
+
+      {
+        (oversList.length > 0)
+          ?
+          <ClearAllOversComponent
+            setOversList={setOversList}
+            setOverId={setOverId} />
+          :
+          ''
+      }
     </>
   )
 }
