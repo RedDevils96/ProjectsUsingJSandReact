@@ -45,13 +45,13 @@ function RunsChangeButtonsComponent({ thisOverId, oversList, setOversList }) {
     }
     return (
         <>
-            <button onClick={handleOnClick}>+6</button>
-            <button onClick={handleOnClick}>+5</button>
-            <button onClick={handleOnClick}>+4</button>
-            <button onClick={handleOnClick}>+3</button>
-            <button onClick={handleOnClick}>+2</button>
-            <button onClick={handleOnClick}>+1</button>
-            <button onClick={handleOnClick}>Reset</button>
+            {' '}<button onClick={handleOnClick}>+6</button>
+            {' '}<button onClick={handleOnClick}>+5</button>
+            {' '}<button onClick={handleOnClick}>+4</button>
+            {' '}<button onClick={handleOnClick}>+3</button>
+            {' '}<button onClick={handleOnClick}>+2</button>
+            {' '}<button onClick={handleOnClick}>+1</button>
+            {' '}<button onClick={handleOnClick}>Reset</button>
         </>
     )
 }
