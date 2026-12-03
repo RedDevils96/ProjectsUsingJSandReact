@@ -1,3 +1,4 @@
+import RemoveOverButtonComponent from "./RemoveOverButtonComponent";
 import RunsChangeButtonsComponent from "./RunsChangeButtonsComponent";
 import TogglePowerplayButtonComponent from "./TogglePowerplayButtonComponent";
 
@@ -19,6 +20,10 @@ function ShowOversAndRunsComponent({ oversList, setOversList }) {
                                 oversList={oversList}
                                 setOversList={setOversList}
                                 thisOver={over} />
+                            <RemoveOverButtonComponent
+                                oversList={oversList}
+                                setOversList={setOversList}
+                                thisOverId={over.overId} />
                         </li>
                     )
                 }
