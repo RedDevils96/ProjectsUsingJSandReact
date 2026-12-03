@@ -7,7 +7,8 @@ function AddOverInputButtonComponent({ oversList, setOversList, oversInputValue,
             {
                 overId: overId,
                 overNum: oversInputValue,
-                runs: 0
+                runs: 0,
+                isPowerPlay: false
             }
         ]);
         setOverId(prev => prev + 1);

@@ -27,6 +27,7 @@ function App() {
 
       <ShowOversAndRunsComponent
         oversList={oversList}
+        setOversList={setOversList}
       />
     </>
   )
