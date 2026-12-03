@@ -3,7 +3,10 @@ function AddOverInputButtonComponent({ oversList, setOversList, oversInputValue,
 }) {
     function handleOnClick() {
         setOversList([
-            ...oversList,
+            ...(oversList.filter(
+                over =>
+                    over.overNum !== oversInputValue
+            )),
             {
                 overId: overId,
                 overNum: oversInputValue,
