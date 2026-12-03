@@ -4,6 +4,7 @@ import OversInputComponent from "./OversInputComponent";
 import { useState } from "react";
 import ShowOversAndRunsComponent from "./ShowOversAndRunsComponent";
 import ClearAllOversComponent from "./ClearAllOversComponent";
+import SummaryCounterComponent from "./SummaryCounterComponent";
 
 function App() {
 
@@ -30,6 +31,13 @@ function App() {
         oversList={oversList}
         setOversList={setOversList}
       />
+
+      {(oversList.length > 0) ?
+        <SummaryCounterComponent
+          oversList={oversList} />
+        :
+        ''
+      }
 
       {
         (oversList.length > 0)
