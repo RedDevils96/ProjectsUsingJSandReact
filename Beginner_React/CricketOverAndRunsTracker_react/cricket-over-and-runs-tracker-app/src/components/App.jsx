@@ -2,6 +2,7 @@ import AddOverInputButtonComponent from "./AddOverInputButtonComponent";
 import OversInputComponent from "./OversInputComponent";
 
 import { useState } from "react";
+import ShowOversAndRunsComponent from "./ShowOversAndRunsComponent";
 
 function App() {
 
@@ -19,8 +20,13 @@ function App() {
         oversList={oversList}
         setOversList={setOversList}
         oversInputValue={oversInputValue}
+        setOversInputValue={setOversInputValue}
         overId={overId}
         setOverId={setOverId}
+      />
+
+      <ShowOversAndRunsComponent
+        oversList={oversList}
       />
     </>
   )

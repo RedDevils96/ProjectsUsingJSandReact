@@ -1,5 +1,5 @@
 function AddOverInputButtonComponent({ oversList, setOversList, oversInputValue,
-    overId, setOverId
+    setOversInputValue, overId, setOverId
 }) {
     function handleOnClick() {
         setOversList([
@@ -11,10 +11,11 @@ function AddOverInputButtonComponent({ oversList, setOversList, oversInputValue,
             }
         ]);
         setOverId(prev => prev + 1);
+        setOversInputValue('');
     }
     return (
         <>
-            <button onClick={handleOnClick}>Add Over</button>
+            <button disabled={oversInputValue === ''} onClick={handleOnClick}>Add Over</button>
         </>
     )
 }
