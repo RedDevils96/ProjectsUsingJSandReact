@@ -1,9 +1,29 @@
+import axios from 'axios';
+
 function SearchFieldComponent() {
+    const clientId = "prYKL2JZ6umlffxkMO_7yph4FlOYFUNPDV0ruDv0zeY";
+
+    let url = "https://api.unsplash.com/search/photos?" +
+        "client_id=" + clientId + "&query=";
+
+
+
     const handleOnKeyUp = (e) => {
+        let query = e.target.value;
         if (e.keyCode === 13)
         //here 13 is key code for enter
         {
-            console.log(e.target.value);
+            axios.get((url + query))
+                .then(response => {
+                    // Access the response data
+                    const responseData = response.data;
+                    // Process the response data here
+                    (responseData.results).map((res, index) => console.log(res.urls.raw));
+                })
+                .catch(error => {
+                    // Handle any errors
+                    console.log("error");
+                });
         }
     };
 
