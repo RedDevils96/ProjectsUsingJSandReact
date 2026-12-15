@@ -1,0 +1,11 @@
+.search-result {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 5px;
+    list-style-type: none;
+}
+
+img {
+    width: 150px;
+    height: 150px;
+}
