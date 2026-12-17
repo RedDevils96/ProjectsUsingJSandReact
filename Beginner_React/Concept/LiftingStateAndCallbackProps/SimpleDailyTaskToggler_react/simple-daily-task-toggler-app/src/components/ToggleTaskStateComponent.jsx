@@ -6,7 +6,7 @@ function ToggleTaskStateComponent({ inputTask, handleToggleTask }) {
         <>
             <button onClick={handleOnClick}>
                 {
-                    inputTask.isDone ? "Mark UnDone" : "Done"
+                    inputTask.isDone ? "Un-Done" : "Done"
                 }
             </button>
         </>
